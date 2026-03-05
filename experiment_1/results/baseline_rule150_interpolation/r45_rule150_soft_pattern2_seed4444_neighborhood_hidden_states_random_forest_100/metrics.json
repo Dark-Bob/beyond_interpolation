@@ -1,0 +1,15 @@
+{
+  "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_random_forest_100",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    2
+  ],
+  "space": "neighborhood_hidden_states",
+  "method": "random_forest_100",
+  "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+  "transformer_holdout_accuracy": 1.0,
+  "final_holdout_accuracy": 0.9887200189978628,
+  "final_other_accuracy": 0.9999717088958547,
+  "holdout_correct": 24981,
+  "holdout_total": 25266
+}

@@ -1,0 +1,4777 @@
+{
+  "timestamp": "2026-02-25T20:23:47.600915",
+  "num_experiments": 1,
+  "num_runs": 318,
+  "results": [
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_input_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "knn_k1",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25385
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_input_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "rbf_svm_C10.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25397
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_input_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "random_forest_100",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25175
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_input_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "knn_k5",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25304
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_input_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "gp_ls1.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25166
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.33954149074695184,
+      "final_other_accuracy": 0.5230757909395042,
+      "holdout_correct": 8605,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.21461547567375608,
+      "final_other_accuracy": 0.5417673797245509,
+      "holdout_correct": 5439,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.2869431401175867,
+      "final_other_accuracy": 0.5292402791850875,
+      "holdout_correct": 7272,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.16643649133883123,
+      "final_other_accuracy": 0.548096027895866,
+      "holdout_correct": 4218,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.029002091307264333,
+      "final_other_accuracy": 0.5654686765879643,
+      "holdout_correct": 735,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.1275302844967052,
+      "final_other_accuracy": 0.5527604340614863,
+      "holdout_correct": 3232,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.08893974667561062,
+      "final_other_accuracy": 0.558115444052599,
+      "holdout_correct": 2254,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5696349422892951,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5712255953627652,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 0.9928958376967796,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9901730472044696,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.6922341033754678,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.965710452590459,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 24474,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9756540267529495,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 24726,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9789685514737797,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 24810,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9775085822515093,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 24773,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9828749556090439,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 24909,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.570568955659838,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5702915819922222,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5703651709244468,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 0.8789688492389206,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25353,
+      "holdout_total": 25353
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25234,
+      "holdout_total": 25234
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.7691670283707532,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 19493,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_input_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "rbf_svm_C10.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_input_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "random_forest_100",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_input_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "knn_k1",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_input_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "knn_k5",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_input_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "gp_ls1.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25368
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed456_neighborhood_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9997237896065975,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25336,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.3872864301779584,
+      "final_other_accuracy": 0.5175509603355656,
+      "holdout_correct": 9815,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.2671349090478633,
+      "final_other_accuracy": 0.5316121070775571,
+      "holdout_correct": 6770,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.24918123347669968,
+      "final_other_accuracy": 0.5354443922403301,
+      "holdout_correct": 6315,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.10641991871522709,
+      "final_other_accuracy": 0.5534736806353555,
+      "holdout_correct": 2697,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.019453103421063017,
+      "final_other_accuracy": 0.5668781876744199,
+      "holdout_correct": 493,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.1275302844967052,
+      "final_other_accuracy": 0.5527604340614863,
+      "holdout_correct": 3232,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.23667284851832854,
+      "final_other_accuracy": 0.5389370361774513,
+      "holdout_correct": 5998,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.011087874363729629,
+      "final_other_accuracy": 0.5710670961241275,
+      "holdout_correct": 281,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5696349422892951,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.8189638164384643,
+      "final_other_accuracy": 0.9986131316619211,
+      "holdout_correct": 20755,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.8213313340962002,
+      "final_other_accuracy": 0.9986187923490153,
+      "holdout_correct": 20815,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.820857830564653,
+      "final_other_accuracy": 0.9987150240296168,
+      "holdout_correct": 20803,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.8301306080574518,
+      "final_other_accuracy": 0.9985395427296966,
+      "holdout_correct": 21038,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.6867379552539162,
+      "final_other_accuracy": 0.9984885965458488,
+      "holdout_correct": 17404,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.8230007190221299,
+      "final_other_accuracy": 0.9966603754393499,
+      "holdout_correct": 20603,
+      "holdout_total": 25034
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.9336700469557668,
+      "final_other_accuracy": 0.995318611773097,
+      "holdout_correct": 23662,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.019453103421063017,
+      "final_other_accuracy": 0.9958450556728575,
+      "holdout_correct": 493,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.9750226887108866,
+      "final_other_accuracy": 0.9942487419122933,
+      "holdout_correct": 24710,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.019453103421063017,
+      "final_other_accuracy": 0.9958224129244808,
+      "holdout_correct": 493,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.9483486564337292,
+      "final_other_accuracy": 0.9989357908262905,
+      "holdout_correct": 24034,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.08298149390364203,
+      "final_other_accuracy": 0.9965073560628789,
+      "holdout_correct": 2103,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 0.9928958376967796,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9901730472044696,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.7725026463712166,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5706142411565915,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5715652365884171,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.7948151363295585,
+      "final_other_accuracy": 0.9999490538161522,
+      "holdout_correct": 20143,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.8404687684962318,
+      "final_other_accuracy": 0.9999886786258116,
+      "holdout_correct": 21300,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5701840289374325,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.831708953162609,
+      "final_other_accuracy": 0.999943393129058,
+      "holdout_correct": 21078,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.8320640808112694,
+      "final_other_accuracy": 0.9998641435097392,
+      "holdout_correct": 21087,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.8428757447815965,
+      "final_other_accuracy": 0.9996377160259712,
+      "holdout_correct": 21361,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.9677228425995343,
+      "final_other_accuracy": 0.860169707399084,
+      "holdout_correct": 24525,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.05007299846111352,
+      "final_other_accuracy": 0.9991678789971526,
+      "holdout_correct": 1269,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.01925581028291836,
+      "final_other_accuracy": 0.9983923648652473,
+      "holdout_correct": 488,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.8576727301424456,
+      "final_other_accuracy": 0.9955620213181476,
+      "holdout_correct": 21736,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.019984991508353412,
+      "final_other_accuracy": 0.9974247372382995,
+      "holdout_correct": 506,
+      "holdout_total": 25319
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.9550673000791766,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 24125,
+      "holdout_total": 25260
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_input_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "rbf_svm_C10.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_input_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "knn_k1",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25424
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_input_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "random_forest_100",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_input_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "knn_k5",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25410
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_input_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "input",
+      "method": "gp_ls1.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1111_neighborhood_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+      "transformer_holdout_accuracy": 0.9502821291875468,
+      "final_holdout_accuracy": 0.9564771337252891,
+      "final_other_accuracy": 0.9894994254402599,
+      "holdout_correct": 24240,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.3819200568204238,
+      "final_other_accuracy": 0.5145451354885456,
+      "holdout_correct": 9679,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.2446434912993726,
+      "final_other_accuracy": 0.5346518960471422,
+      "holdout_correct": 6200,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.2599139801917689,
+      "final_other_accuracy": 0.5331291712188025,
+      "holdout_correct": 6587,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.09904115534861697,
+      "final_other_accuracy": 0.5572776623626576,
+      "holdout_correct": 2510,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.06021386576174881,
+      "final_other_accuracy": 0.5608665379803801,
+      "holdout_correct": 1526,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.26741111944126583,
+      "final_other_accuracy": 0.534561325053635,
+      "holdout_correct": 6777,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.05267726788462297,
+      "final_other_accuracy": 0.5633006334308859,
+      "holdout_correct": 1335,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5696349422892951,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.10902418813873653,
+      "final_other_accuracy": 0.5540963562157175,
+      "holdout_correct": 2763,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9897802154441069,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25084,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9887148324981258,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25057,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9889515842638993,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25063,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9895040050507043,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25077,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.989109418774415,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25067,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.987925659945547,
+      "final_other_accuracy": 0.9999886786258116,
+      "holdout_correct": 25037,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9981454445014403,
+      "final_other_accuracy": 0.999830179387174,
+      "holdout_correct": 25296,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9605808309986978,
+      "final_other_accuracy": 0.9999830179387174,
+      "holdout_correct": 24344,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.8794933512212445,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 22289,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.8858461902695024,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 22450,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 0.9941525102316919,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9968038511620566,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25262,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25258
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 0.9823896024499453,
+      "holdout_correct": 25343,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9901730472044696,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.7570885954137113,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5713444697917434,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.7135698220415894,
+      "final_other_accuracy": 0.9998188580129856,
+      "holdout_correct": 18084,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.7289586868168725,
+      "final_other_accuracy": 0.99971696564529,
+      "holdout_correct": 18474,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5703651709244468,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.7462021070907154,
+      "final_other_accuracy": 0.999603751903406,
+      "holdout_correct": 18911,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5703651709244468,
+      "holdout_correct": 0,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9479540701574399,
+      "final_other_accuracy": 0.8119236712952218,
+      "holdout_correct": 24024,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.743558379039577,
+      "final_other_accuracy": 0.9996546980872538,
+      "holdout_correct": 18844,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.7914216943534704,
+      "final_other_accuracy": 0.9991905217455295,
+      "holdout_correct": 20057,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9775099452518807,
+      "final_other_accuracy": 0.9999830135155794,
+      "holdout_correct": 24818,
+      "holdout_total": 25389
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9740756816477922,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 24686,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9637373021497756,
+      "final_other_accuracy": 0.9999830126499134,
+      "holdout_correct": 24477,
+      "holdout_total": 25398
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_input_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "knn_k1",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.8352996882768418,
+      "final_other_accuracy": 0.9973564591270089,
+      "holdout_correct": 21169,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_input_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "rbf_svm_C10.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25329
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_input_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "knn_k5",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9979481513632956,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25291,
+      "holdout_total": 25343
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_input_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "random_forest_100",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25513
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_input_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "gp_ls1.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern5_seed1000_neighborhood_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        5
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+      "transformer_holdout_accuracy": 0.9550566231306475,
+      "final_holdout_accuracy": 0.9999604226857165,
+      "final_other_accuracy": 0.9983591066750409,
+      "holdout_correct": 25266,
+      "holdout_total": 25267
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.42298220527486496,
+      "final_other_accuracy": 0.5080532054472243,
+      "holdout_correct": 10649,
+      "holdout_total": 25176
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.2457848492044645,
+      "final_other_accuracy": 0.5381986488168661,
+      "holdout_correct": 6210,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.3034512783978469,
+      "final_other_accuracy": 0.5284834836534,
+      "holdout_correct": 7667,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.13939681785799096,
+      "final_other_accuracy": 0.5520612898480202,
+      "holdout_correct": 3522,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.04832581334599857,
+      "final_other_accuracy": 0.5640284269014451,
+      "holdout_correct": 1221,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.04967149529011319,
+      "final_other_accuracy": 0.5638530220557448,
+      "holdout_correct": 1255,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.12855161482068556,
+      "final_other_accuracy": 0.5528187141119566,
+      "holdout_correct": 3244,
+      "holdout_total": 25235
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5710955447169193,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5695517861790366,
+      "holdout_correct": 0,
+      "holdout_total": 25254
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9258291775508589,
+      "final_other_accuracy": 0.9966899408150102,
+      "holdout_correct": 23392,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9356447399667538,
+      "final_other_accuracy": 0.9966786243733521,
+      "holdout_correct": 23640,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.952069975461094,
+      "final_other_accuracy": 0.9967917887899329,
+      "holdout_correct": 24055,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9363571598195203,
+      "final_other_accuracy": 0.9966107257234035,
+      "holdout_correct": 23658,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9559011164274323,
+      "final_other_accuracy": 0.9963373276056975,
+      "holdout_correct": 23974,
+      "holdout_total": 25080
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9101955196707037,
+      "final_other_accuracy": 0.9937985899713694,
+      "holdout_correct": 22997,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.8308002849679411,
+      "final_other_accuracy": 0.9929215657428678,
+      "holdout_correct": 20991,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9908572785561625,
+      "final_other_accuracy": 0.9910430364276257,
+      "holdout_correct": 25035,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9489432438850629,
+      "final_other_accuracy": 0.9907771000486607,
+      "holdout_correct": 23976,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.8683606427610228,
+      "final_other_accuracy": 0.9938325392963436,
+      "holdout_correct": 21940,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.00011873664212776063,
+      "final_other_accuracy": 0.9957054103907568,
+      "holdout_correct": 3,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9901448587033959,
+      "final_other_accuracy": 0.9969615354148041,
+      "holdout_correct": 25017,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9946982470831872,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9851301956612762,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.7374755281949144,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.7355339191007678,
+      "final_other_accuracy": 0.999864202700103,
+      "holdout_correct": 18584,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.7353756035779309,
+      "final_other_accuracy": 0.9996152409836251,
+      "holdout_correct": 18580,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.7327633974511201,
+      "final_other_accuracy": 0.9995926081003089,
+      "holdout_correct": 18514,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.734306973798781,
+      "final_other_accuracy": 0.9990494189007209,
+      "holdout_correct": 18553,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.7606665083511438,
+      "final_other_accuracy": 0.9976518383559474,
+      "holdout_correct": 19219,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5707277603630314,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5711665090787619,
+      "holdout_correct": 0,
+      "holdout_total": 25379
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.572793010965632,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.010211351222987414,
+      "final_other_accuracy": 0.8572430884832574,
+      "holdout_correct": 258,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.25868756431568113,
+      "final_other_accuracy": 0.9965711181776002,
+      "holdout_correct": 6536,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.5808200744082958,
+      "final_other_accuracy": 0.994273880521009,
+      "holdout_correct": 14675,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_input_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "knn_k1",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.7021293437821579,
+      "final_other_accuracy": 0.9939004379462921,
+      "holdout_correct": 17740,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9903427531069421,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25022,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.5271906910472571,
+      "final_other_accuracy": 0.9992248237464212,
+      "holdout_correct": 13320,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_input_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "knn_k5",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_input_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "rbf_svm_C10.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25267
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_input_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "random_forest_100",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25250
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_input_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "gp_ls1.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed456_neighborhood_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9905884213856374,
+      "final_other_accuracy": 0.9913984336094889,
+      "holdout_correct": 25050,
+      "holdout_total": 25288
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.3976998774848832,
+      "final_other_accuracy": 0.5148757477489714,
+      "holdout_correct": 10063,
+      "holdout_total": 25303
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.22631203989551177,
+      "final_other_accuracy": 0.5393076600993584,
+      "holdout_correct": 5718,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.2718227225878062,
+      "final_other_accuracy": 0.5329573353547468,
+      "holdout_correct": 6857,
+      "holdout_total": 25226
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.18182537797831078,
+      "final_other_accuracy": 0.5444453246121289,
+      "holdout_correct": 4594,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.051333808279901846,
+      "final_other_accuracy": 0.5663143481163783,
+      "holdout_correct": 1297,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.059605794348135836,
+      "final_other_accuracy": 0.5639209207056933,
+      "holdout_correct": 1506,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5727251123156835,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.1184991688435051,
+      "final_other_accuracy": 0.5546640714293798,
+      "holdout_correct": 2994,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5727816945239739,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 7.915776141850709e-05,
+      "final_other_accuracy": 0.9970181176230946,
+      "holdout_correct": 2,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 7.915776141850709e-05,
+      "final_other_accuracy": 0.9972218135729402,
+      "holdout_correct": 2,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9970916744938721,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9969898265189494,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9969615354148041,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9960392454196703,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9956261952991501,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.9900657009419773,
+      "final_other_accuracy": 0.9930120972761325,
+      "holdout_correct": 25015,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9958412076906538,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9959600303280637,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.8995883796406238,
+      "final_other_accuracy": 0.9959996378738669,
+      "holdout_correct": 22729,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.9855141296604132,
+      "final_other_accuracy": 0.997731053447554,
+      "holdout_correct": 24900,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9971652313646497,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9851301956612762,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.7711079928027431,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.8970157523945222,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 22664,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.8995488007599145,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 22728,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.899311327475659,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 22722,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5708918487670737,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5729288082655289,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.9029921633816196,
+      "final_other_accuracy": 0.9998189369334707,
+      "holdout_correct": 22815,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.9030713211430381,
+      "final_other_accuracy": 0.9993096970588569,
+      "holdout_correct": 22817,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.8718016906763837,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.10911897411541202,
+      "final_other_accuracy": 0.9946133737707515,
+      "holdout_correct": 2757,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5708918487670737,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.96924720968891,
+      "final_other_accuracy": 0.9995699752169928,
+      "holdout_correct": 24489,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_input_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "knn_k1",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.04837430610626487,
+      "final_other_accuracy": 0.9971716257495192,
+      "holdout_correct": 1220,
+      "holdout_total": 25220
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.0035881865857024567,
+      "final_other_accuracy": 0.9969995301150935,
+      "holdout_correct": 91,
+      "holdout_total": 25361
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_input_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "rbf_svm_C10.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.8914351302145175,
+      "final_other_accuracy": 0.9944549435875384,
+      "holdout_correct": 22523,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_input_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "knn_k5",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_input_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "random_forest_100",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+      "transformer_holdout_accuracy": 0.9684160531940157,
+      "final_holdout_accuracy": 0.9643790073616718,
+      "final_other_accuracy": 0.9920445415143663,
+      "holdout_correct": 24366,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_input_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "input",
+      "method": "gp_ls1.0",
+      "model_path": null,
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.3609593920683923,
+      "final_other_accuracy": 0.5182194710695169,
+      "holdout_correct": 9120,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.17003087152695323,
+      "final_other_accuracy": 0.5478459153303835,
+      "holdout_correct": 4296,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.24158948784928364,
+      "final_other_accuracy": 0.5383570790000792,
+      "holdout_correct": 6104,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.18455647230665984,
+      "final_other_accuracy": 0.5442833773893553,
+      "holdout_correct": 4675,
+      "holdout_total": 25331
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.05050265178500752,
+      "final_other_accuracy": 0.5651827039505698,
+      "holdout_correct": 1276,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.07084619646956385,
+      "final_other_accuracy": 0.5630721875813369,
+      "holdout_correct": 1790,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.03989551175492757,
+      "final_other_accuracy": 0.5663596138830106,
+      "holdout_correct": 1008,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5710955447169193,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5707051274797152,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.966753740204227,
+      "final_other_accuracy": 0.997204838910453,
+      "holdout_correct": 24426,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9658038470672049,
+      "final_other_accuracy": 0.9972218135729402,
+      "holdout_correct": 24402,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9669912134884825,
+      "final_other_accuracy": 0.9972501046770853,
+      "holdout_correct": 24432,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9673474234148658,
+      "final_other_accuracy": 0.9973802437561533,
+      "holdout_correct": 24441,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9675453178184121,
+      "final_other_accuracy": 0.9970577251688979,
+      "holdout_correct": 24446,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9724135201456503,
+      "final_other_accuracy": 0.9956035624158339,
+      "holdout_correct": 24569,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9885221245943164,
+      "final_other_accuracy": 0.9942003236502315,
+      "holdout_correct": 24976,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 0.9889212036167347,
+      "holdout_correct": 25266,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9766088815008311,
+      "final_other_accuracy": 0.9900698224450304,
+      "holdout_correct": 24675,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.00312673157603103,
+      "final_other_accuracy": 0.9959713467697218,
+      "holdout_correct": 79,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9842476054777171,
+      "final_other_accuracy": 0.9971143073771883,
+      "holdout_correct": 24868,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9436792527507322,
+      "final_other_accuracy": 0.9933742234091912,
+      "holdout_correct": 23843,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9890683173582898,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.9851301956612762,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.7831034209603133,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_knn_k1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9508430301591071,
+      "final_other_accuracy": 0.9997736711668384,
+      "holdout_correct": 24024,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_knn_k3",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k3",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9528219741945698,
+      "final_other_accuracy": 0.9995190512295314,
+      "holdout_correct": 24074,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_knn_k5",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k5",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.952386606506768,
+      "final_other_accuracy": 0.9994454943587538,
+      "holdout_correct": 24063,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.570405241775776,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5708918487670737,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_embedding_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "embedding",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 0.5720574422578565,
+      "holdout_correct": 0,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_knn_k11",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k11",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9473205097759836,
+      "final_other_accuracy": 0.9983874070637229,
+      "holdout_correct": 23935,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_knn_k21",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "knn_k21",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.953178184120953,
+      "final_other_accuracy": 0.997465117068589,
+      "holdout_correct": 24083,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_gp_ls0.1",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls0.1",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.016702287659304996,
+      "final_other_accuracy": 0.8557380017427321,
+      "holdout_correct": 422,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_rbf_svm_C10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.8835193540726668,
+      "final_other_accuracy": 0.992808401326287,
+      "holdout_correct": 22323,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_rbf_svm_C1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9830206601757302,
+      "final_other_accuracy": 0.9915749091855557,
+      "holdout_correct": 24837,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_random_forest_100",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "random_forest_100",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9887200189978628,
+      "final_other_accuracy": 0.9999717088958547,
+      "holdout_correct": 24981,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_rbf_svm_C100.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "rbf_svm_C100.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.5114382965249743,
+      "final_other_accuracy": 0.9986476852218589,
+      "holdout_correct": 12922,
+      "holdout_total": 25266
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_gp_ls1.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls1.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9469227099236641,
+      "final_other_accuracy": 0.9925698905274586,
+      "holdout_correct": 23817,
+      "holdout_total": 25152
+    },
+    {
+      "name": "r45_rule150_soft_pattern2_seed4444_neighborhood_hidden_states_gp_ls10.0",
+      "rule_function": "rule150",
+      "hidden_patterns": [
+        2
+      ],
+      "space": "neighborhood_hidden_states",
+      "method": "gp_ls10.0",
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "transformer_holdout_accuracy": 1.0,
+      "final_holdout_accuracy": 0.9885933059677928,
+      "final_other_accuracy": 0.9910394873884889,
+      "holdout_correct": 25047,
+      "holdout_total": 25336
+    }
+  ]
+}

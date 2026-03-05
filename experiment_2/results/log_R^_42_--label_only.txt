@@ -1,0 +1,67 @@
+
+============================================================
+Training: holdout=R^, seed=42, mode=label_only, symbols=familiar
+============================================================
+Generating balanced training data...
+
+  Total examples: 144000
+  Holdout chain (R^): 0 examples
+
+  Slot 1 marginals:
+    ^ (XOR): 20571
+    | (OR): 20571
+    & (AND): 20571
+    r (NOR): 20571
+    d (NAND): 20571
+    L (<<): 20571
+    R (>>): 20574
+
+  Slot 2 marginals:
+    ^ (XOR): 20574
+    | (OR): 20571
+    & (AND): 20571
+    r (NOR): 20571
+    d (NAND): 20571
+    L (<<): 20571
+    R (>>): 20571
+
+  Slot 1 max-min spread: 0.01%
+  Slot 2 max-min spread: 0.01%
+
+Generating eval data (200 holdout + 300 seen samples)...
+  Eval examples: 500
+Generating full test data (500/chain for final eval)...
+  Test examples: 24500
+Parameters: 180,428
+/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/torch/nn/modules/activation.py:1336: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  key_padding_mask = F._canonical_mask(
+  Epoch 10: loss=0.3447, seen=62.3%, holdout=4.5%
+    [NEW BEST: 4.5%]
+  Epoch 20: loss=0.2696, seen=82.3%, holdout=6.5%
+    [NEW BEST: 6.5%]
+  Epoch 30: loss=0.2400, seen=86.7%, holdout=6.0%
+  Epoch 40: loss=0.2183, seen=82.3%, holdout=2.5%
+  Epoch 50: loss=0.2030, seen=87.7%, holdout=6.5%
+  Epoch 60: loss=0.1923, seen=87.0%, holdout=5.5%
+  Epoch 70: loss=0.1854, seen=89.7%, holdout=2.0%
+  Epoch 80: loss=0.1796, seen=92.0%, holdout=7.0%
+    [NEW BEST: 7.0%]
+  Epoch 90: loss=0.1745, seen=86.3%, holdout=3.0%
+  Epoch 100: loss=0.1704, seen=89.7%, holdout=5.0%
+  Epoch 110: loss=0.1662, seen=92.3%, holdout=6.0%
+  Epoch 120: loss=0.1634, seen=89.7%, holdout=8.5%
+    [NEW BEST: 8.5%]
+  Epoch 130: loss=0.1601, seen=89.0%, holdout=8.0%
+  Epoch 140: loss=0.1574, seen=90.3%, holdout=8.5%
+  Epoch 150: loss=0.1561, seen=90.7%, holdout=4.0%
+
+  Running final evaluation on full test set (24500 examples)...
+
+  Final holdout: 8.0% (best during training: 8.5%)
+
+============================================================
+SUMMARY
+============================================================
+  R^: mean=8.5%, min=8.5%, max=8.5% (n=1)
+
+Summary saved to results/summary.json

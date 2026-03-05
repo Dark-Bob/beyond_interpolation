@@ -1,0 +1,71 @@
+
+============================================================
+Training: holdout=&L, seed=456, mode=full, symbols=familiar
+============================================================
+Generating balanced training data...
+
+  Total examples: 144000
+  Holdout chain (&L): 0 examples
+
+  Slot 1 marginals:
+    ^ (XOR): 20571
+    | (OR): 20571
+    & (AND): 20574
+    r (NOR): 20571
+    d (NAND): 20571
+    L (<<): 20571
+    R (>>): 20571
+
+  Slot 2 marginals:
+    ^ (XOR): 20571
+    | (OR): 20571
+    & (AND): 20571
+    r (NOR): 20571
+    d (NAND): 20571
+    L (<<): 20574
+    R (>>): 20571
+
+  Slot 1 max-min spread: 0.01%
+  Slot 2 max-min spread: 0.01%
+
+Generating eval data (200 holdout + 300 seen samples)...
+  Eval examples: 500
+Generating full test data (500/chain for final eval)...
+  Test examples: 24500
+Parameters: 180,428
+/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/torch/nn/modules/activation.py:1336: UserWarning: Support for mismatched key_padding_mask and attn_mask is deprecated. Use same type for both instead.
+  key_padding_mask = F._canonical_mask(
+  Epoch 10: loss=0.0710, seen=72.7%, holdout=17.0%
+    [NEW BEST: 17.0%]
+  Epoch 20: loss=0.0542, seen=67.7%, holdout=21.0%
+    [NEW BEST: 21.0%]
+  Epoch 30: loss=0.0479, seen=87.3%, holdout=30.0%
+    [NEW BEST: 30.0%]
+  Epoch 40: loss=0.0443, seen=81.0%, holdout=32.5%
+    [NEW BEST: 32.5%]
+  Epoch 50: loss=0.0412, seen=80.0%, holdout=51.5%
+    [NEW BEST: 51.5%]
+  Epoch 60: loss=0.0386, seen=84.7%, holdout=41.5%
+  Epoch 70: loss=0.0369, seen=84.3%, holdout=40.0%
+  Epoch 80: loss=0.0356, seen=85.3%, holdout=45.5%
+  Epoch 90: loss=0.0343, seen=90.0%, holdout=58.5%
+    [NEW BEST: 58.5%]
+  Epoch 100: loss=0.0334, seen=88.3%, holdout=46.5%
+  Epoch 110: loss=0.0325, seen=84.7%, holdout=52.5%
+  Epoch 120: loss=0.0321, seen=88.3%, holdout=60.0%
+    [NEW BEST: 60.0%]
+  Epoch 130: loss=0.0318, seen=89.0%, holdout=47.5%
+  Epoch 140: loss=0.0311, seen=86.3%, holdout=63.5%
+    [NEW BEST: 63.5%]
+  Epoch 150: loss=0.0305, seen=91.0%, holdout=50.5%
+
+  Running final evaluation on full test set (24500 examples)...
+
+  Final holdout: 54.8% (best during training: 63.5%)
+
+============================================================
+SUMMARY
+============================================================
+  &L: mean=63.5%, min=63.5%, max=63.5% (n=1)
+
+Summary saved to results/summary.json

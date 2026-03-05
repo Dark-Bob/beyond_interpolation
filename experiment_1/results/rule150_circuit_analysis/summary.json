@@ -1,0 +1,25 @@
+{
+  "num_models": 2,
+  "models": [
+    {
+      "hidden_pattern": 2,
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+      "xor_accuracy": 1.0,
+      "two_stage_decomposition": "left XOR (center XOR right)",
+      "two_stage_separation": 0.11801134049892426,
+      "attention_neighbor_ratio": 0.5449724681675434,
+      "input_attribution_neighbor_ratio": 0.46931809186935425,
+      "baseline_accuracy": 1.0
+    },
+    {
+      "hidden_pattern": 2,
+      "model_path": "results/rule150_soft/rule150_soft_pattern2_seed456/model.pt",
+      "xor_accuracy": 1.0,
+      "two_stage_decomposition": "(left XOR center) XOR right",
+      "two_stage_separation": 0.42035597562789917,
+      "attention_neighbor_ratio": 0.5148231089115143,
+      "input_attribution_neighbor_ratio": 0.37456339597702026,
+      "baseline_accuracy": 1.0
+    }
+  ]
+}

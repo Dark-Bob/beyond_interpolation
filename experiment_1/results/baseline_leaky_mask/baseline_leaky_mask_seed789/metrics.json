@@ -1,0 +1,891 @@
+{
+  "rule_function": "radius2_rule_d",
+  "radius": 2,
+  "hidden_patterns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "num_hidden": 8,
+  "unroll_mode": "gumbel",
+  "mask_all_steps": false,
+  "num_steps": 4,
+  "num_epochs": 50,
+  "actual_epochs": 30,
+  "early_stopped": true,
+  "early_stopping_threshold": 0.99,
+  "best_epoch": 30,
+  "best_holdout_accuracy": 0.993694156717008,
+  "width": 101,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "gumbel_start_temp": 2.0,
+  "gumbel_end_temp": 0.5,
+  "seed": 789,
+  "final_holdout_accuracy": 0.993694156717008,
+  "final_other_accuracy": 0.9959976752172879,
+  "step_accuracies": {
+    "t1": 0.995420792079208,
+    "t2": 0.9859158415841585,
+    "t3": 0.975460396039604,
+    "t4": 0.9651039603960396
+  },
+  "epoch_losses": [
+    2.7754072505197707,
+    2.7551356257906385,
+    2.7484592677681308,
+    2.6848429206070628,
+    2.58674772681704,
+    2.497177922801607,
+    2.415239229323758,
+    2.3256044038541757,
+    2.2348346163512796,
+    2.1395821768766754,
+    2.021050988488896,
+    1.8899433028166461,
+    1.7603286922357644,
+    1.6313695254599212,
+    1.5279139280319214,
+    1.427660087870944,
+    1.3286916837570772,
+    1.251940815312088,
+    1.1838316363134203,
+    1.1083168793635763,
+    1.0539590367086373,
+    1.008376750217122,
+    0.9726071965162921,
+    0.9213991328409523,
+    0.8864317927390907,
+    0.8413774868485274,
+    0.8152075546562292,
+    0.7887656123015532,
+    0.7483009976945865,
+    0.7274220001166034
+  ],
+  "holdout_history": [
+    {
+      "epoch": 1,
+      "holdout": 0.3607179568277062,
+      "other": 0.5543285869019628
+    },
+    {
+      "epoch": 5,
+      "holdout": 0.43083339922511266,
+      "other": 0.7581301349959052
+    },
+    {
+      "epoch": 10,
+      "holdout": 0.8034514114019135,
+      "other": 0.9596333183631416
+    },
+    {
+      "epoch": 15,
+      "holdout": 0.9615719142879734,
+      "other": 0.9861569756690355
+    },
+    {
+      "epoch": 20,
+      "holdout": 0.9787103660947261,
+      "other": 0.9902979948749109
+    },
+    {
+      "epoch": 25,
+      "holdout": 0.9882778524551277,
+      "other": 0.9929397934113544
+    },
+    {
+      "epoch": 30,
+      "holdout": 0.993694156717008,
+      "other": 0.9959976752172879
+    }
+  ],
+  "temperatures": [
+    2.0,
+    1.9442094828578598,
+    1.8899752566172134,
+    1.8372539081409518,
+    1.786003235312651,
+    1.7361822132548368,
+    1.6877509614896005,
+    1.640670712015276,
+    1.5949037782736282,
+    1.5504135249827087,
+    1.5071643388112317,
+    1.4651215998709965,
+    1.4242516540045354,
+    1.3845217858458045,
+    1.3459001926323562,
+    1.3083559587480236,
+    1.2718590309757472,
+    1.236380194440728,
+    1.201891049224654,
+    1.1683639876322776,
+    1.1357721720921488,
+    1.1040895136738125,
+    1.0732906512042744,
+    1.0433509309670188,
+    1.0142463869673273,
+    0.9859537217481,
+    0.9584502877408279,
+    0.9317140691367811,
+    0.9057236642639067,
+    0.8804582684553279
+  ],
+  "mask_coverage": [
+    {
+      "epoch": 1,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 7,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 8,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 9,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 10,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 11,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 12,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 13,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 14,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 15,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 16,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 17,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 18,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 19,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 20,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 21,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 22,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 23,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 24,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 25,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 26,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 27,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 28,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 29,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    },
+    {
+      "epoch": 30,
+      "steps": {
+        "t1": {
+          "hidden": 505413,
+          "total": 2020000,
+          "pct_hidden": 0.25020445544554454
+        },
+        "t2": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t3": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        },
+        "t4": {
+          "hidden": 0,
+          "total": 2020000,
+          "pct_hidden": 0.0
+        }
+      }
+    }
+  ]
+}

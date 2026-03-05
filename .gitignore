@@ -1,0 +1,30 @@
+# Working artifacts (papers, notes, debug scripts)
+artifacts/
+.tasks/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Model weights (too large, reviewers can retrain)
+*.pt
+
+# OS / IDE
+.DS_Store
+.idea/
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+texput.log
+
+# Claude
+.claude/
+CLAUDE.md

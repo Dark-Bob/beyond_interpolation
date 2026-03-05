@@ -1,0 +1,22 @@
+{
+  "name": "rd_radius2_rule_d_k8_soft_seed1111_embedding_knn_k3",
+  "rule_function": "radius2_rule_d",
+  "hidden_patterns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "space": "embedding",
+  "method": "knn_k3",
+  "model_path": "results/radius2_rule_d_k8_soft/radius2_rule_d_k8_soft_seed1111/model.pt",
+  "transformer_holdout_accuracy": 0.9817347987665059,
+  "final_holdout_accuracy": 0.4735708073060805,
+  "final_other_accuracy": 0.5066111008374501,
+  "holdout_correct": 23957,
+  "holdout_total": 50588
+}

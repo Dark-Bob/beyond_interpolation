@@ -1,0 +1,18 @@
+{
+  "name": "rule30_knn_k7_pattern2_seed42",
+  "rule_function": "rule30",
+  "radius": 1,
+  "hidden_patterns": [
+    2
+  ],
+  "seed": 42,
+  "k_neighbors": 7,
+  "final_holdout_accuracy": 0.0,
+  "final_other_accuracy": 1.0,
+  "holdout_correct": 0,
+  "holdout_total": 25266,
+  "visible_correct": 176734,
+  "visible_total": 176734,
+  "num_epochs": 0,
+  "unroll_mode": "knn_baseline"
+}

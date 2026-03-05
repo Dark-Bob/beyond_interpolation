@@ -1,0 +1,93 @@
+{
+  "experiment": "radius2_rule_g_k_sweep_soft",
+  "k_values": {
+    "8": {
+      "k": 8,
+      "hidden_pct": 25.0,
+      "visible": 24,
+      "num_runs": 10,
+      "mean_holdout": 0.9948900925120581,
+      "std_holdout": 0.0032680970814083408,
+      "min_holdout": 0.9894639044832767,
+      "max_holdout": 0.9999209298647901,
+      "perfect_runs": 1
+    },
+    "14": {
+      "k": 14,
+      "hidden_pct": 43.75,
+      "visible": 18,
+      "num_runs": 7,
+      "mean_holdout": 0.992141114667768,
+      "std_holdout": 0.0027166302777677435,
+      "min_holdout": 0.9870008131550415,
+      "max_holdout": 0.9956518792916516,
+      "perfect_runs": 0
+    },
+    "16": {
+      "k": 16,
+      "hidden_pct": 50.0,
+      "visible": 16,
+      "num_runs": 10,
+      "mean_holdout": 0.9920021364562521,
+      "std_holdout": 0.004639440917367781,
+      "min_holdout": 0.9819687048723071,
+      "max_holdout": 0.9975470317105497,
+      "perfect_runs": 0
+    },
+    "20": {
+      "k": 20,
+      "hidden_pct": 62.5,
+      "visible": 12,
+      "num_runs": 10,
+      "mean_holdout": 0.9916078654977708,
+      "std_holdout": 0.0023968981971468004,
+      "min_holdout": 0.9885802982426963,
+      "max_holdout": 0.9961353575190263,
+      "perfect_runs": 0
+    },
+    "24": {
+      "k": 24,
+      "hidden_pct": 75.0,
+      "visible": 8,
+      "num_runs": 10,
+      "mean_holdout": 0.9708553186998735,
+      "std_holdout": 0.041841999905764114,
+      "min_holdout": 0.8525419480793583,
+      "max_holdout": 0.9981202511608274,
+      "perfect_runs": 0
+    },
+    "26": {
+      "k": 26,
+      "hidden_pct": 81.25,
+      "visible": 6,
+      "num_runs": 10,
+      "mean_holdout": 0.8125189584285062,
+      "std_holdout": 0.13580088739725704,
+      "min_holdout": 0.624376427592508,
+      "max_holdout": 0.9865753007461551,
+      "perfect_runs": 0
+    },
+    "27": {
+      "k": 27,
+      "hidden_pct": 84.375,
+      "visible": 5,
+      "num_runs": 10,
+      "mean_holdout": 0.9569937700186546,
+      "std_holdout": 0.09312694587527862,
+      "min_holdout": 0.6804934708387597,
+      "max_holdout": 0.9999765349101873,
+      "perfect_runs": 1
+    },
+    "28": {
+      "k": 28,
+      "hidden_pct": 87.5,
+      "visible": 4,
+      "num_runs": 10,
+      "mean_holdout": 0.8228175321150715,
+      "std_holdout": 0.13042970857253455,
+      "min_holdout": 0.6395139768409626,
+      "max_holdout": 0.9891837796272842,
+      "perfect_runs": 0
+    }
+  }
+}

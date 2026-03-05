@@ -1,0 +1,550 @@
+{
+  "experiment_name": "rule30_knn",
+  "generated": "2026-02-02T15:25:43.399261",
+  "runs": [
+    {
+      "name": "rule30_knn_k1_pattern3_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        3
+      ],
+      "seed": 42,
+      "k_neighbors": 1,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25275,
+      "holdout_total": 25275,
+      "visible_correct": 176725,
+      "visible_total": 176725,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k1_pattern0_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        0
+      ],
+      "seed": 42,
+      "k_neighbors": 1,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25287,
+      "visible_correct": 176713,
+      "visible_total": 176713,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k1_pattern2_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        2
+      ],
+      "seed": 42,
+      "k_neighbors": 1,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25348,
+      "visible_correct": 176652,
+      "visible_total": 176652,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k1_pattern4_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        4
+      ],
+      "seed": 42,
+      "k_neighbors": 1,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25231,
+      "visible_correct": 176769,
+      "visible_total": 176769,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k1_pattern1_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        1
+      ],
+      "seed": 42,
+      "k_neighbors": 1,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25290,
+      "visible_correct": 176710,
+      "visible_total": 176710,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k1_pattern5_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        5
+      ],
+      "seed": 42,
+      "k_neighbors": 1,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343,
+      "visible_correct": 176657,
+      "visible_total": 176657,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k1_pattern7_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        7
+      ],
+      "seed": 42,
+      "k_neighbors": 1,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25136,
+      "holdout_total": 25136,
+      "visible_correct": 176864,
+      "visible_total": 176864,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k1_pattern6_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        6
+      ],
+      "seed": 42,
+      "k_neighbors": 1,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25248,
+      "visible_correct": 176752,
+      "visible_total": 176752,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k3_pattern0_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        0
+      ],
+      "seed": 42,
+      "k_neighbors": 3,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25417,
+      "visible_correct": 176583,
+      "visible_total": 176583,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k3_pattern1_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        1
+      ],
+      "seed": 42,
+      "k_neighbors": 3,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25171,
+      "visible_correct": 176829,
+      "visible_total": 176829,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k3_pattern2_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        2
+      ],
+      "seed": 42,
+      "k_neighbors": 3,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266,
+      "visible_correct": 176734,
+      "visible_total": 176734,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k3_pattern4_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        4
+      ],
+      "seed": 42,
+      "k_neighbors": 3,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25171,
+      "visible_correct": 176829,
+      "visible_total": 176829,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k3_pattern3_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        3
+      ],
+      "seed": 42,
+      "k_neighbors": 3,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25248,
+      "holdout_total": 25248,
+      "visible_correct": 176752,
+      "visible_total": 176752,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k3_pattern6_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        6
+      ],
+      "seed": 42,
+      "k_neighbors": 3,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25248,
+      "visible_correct": 176752,
+      "visible_total": 176752,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k3_pattern5_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        5
+      ],
+      "seed": 42,
+      "k_neighbors": 3,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343,
+      "visible_correct": 176657,
+      "visible_total": 176657,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k3_pattern7_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        7
+      ],
+      "seed": 42,
+      "k_neighbors": 3,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25136,
+      "holdout_total": 25136,
+      "visible_correct": 176864,
+      "visible_total": 176864,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k5_pattern2_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        2
+      ],
+      "seed": 42,
+      "k_neighbors": 5,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266,
+      "visible_correct": 176734,
+      "visible_total": 176734,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k5_pattern0_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        0
+      ],
+      "seed": 42,
+      "k_neighbors": 5,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25417,
+      "visible_correct": 176583,
+      "visible_total": 176583,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k5_pattern1_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        1
+      ],
+      "seed": 42,
+      "k_neighbors": 5,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25171,
+      "visible_correct": 176829,
+      "visible_total": 176829,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k5_pattern3_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        3
+      ],
+      "seed": 42,
+      "k_neighbors": 5,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25248,
+      "holdout_total": 25248,
+      "visible_correct": 176752,
+      "visible_total": 176752,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k5_pattern5_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        5
+      ],
+      "seed": 42,
+      "k_neighbors": 5,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25440,
+      "visible_correct": 176560,
+      "visible_total": 176560,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k5_pattern4_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        4
+      ],
+      "seed": 42,
+      "k_neighbors": 5,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25168,
+      "visible_correct": 176832,
+      "visible_total": 176832,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k5_pattern6_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        6
+      ],
+      "seed": 42,
+      "k_neighbors": 5,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25152,
+      "visible_correct": 176848,
+      "visible_total": 176848,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k7_pattern0_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        0
+      ],
+      "seed": 42,
+      "k_neighbors": 7,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25162,
+      "visible_correct": 176838,
+      "visible_total": 176838,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k5_pattern7_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        7
+      ],
+      "seed": 42,
+      "k_neighbors": 5,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25115,
+      "visible_correct": 176885,
+      "visible_total": 176885,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k7_pattern1_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        1
+      ],
+      "seed": 42,
+      "k_neighbors": 7,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25171,
+      "visible_correct": 176829,
+      "visible_total": 176829,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k7_pattern5_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        5
+      ],
+      "seed": 42,
+      "k_neighbors": 7,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25343,
+      "visible_correct": 176657,
+      "visible_total": 176657,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k7_pattern3_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        3
+      ],
+      "seed": 42,
+      "k_neighbors": 7,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25248,
+      "holdout_total": 25248,
+      "visible_correct": 176752,
+      "visible_total": 176752,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k7_pattern2_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        2
+      ],
+      "seed": 42,
+      "k_neighbors": 7,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25266,
+      "visible_correct": 176734,
+      "visible_total": 176734,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k7_pattern4_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        4
+      ],
+      "seed": 42,
+      "k_neighbors": 7,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25171,
+      "visible_correct": 176829,
+      "visible_total": 176829,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k7_pattern7_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        7
+      ],
+      "seed": 42,
+      "k_neighbors": 7,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 25136,
+      "holdout_total": 25136,
+      "visible_correct": 176864,
+      "visible_total": 176864,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    },
+    {
+      "name": "rule30_knn_k7_pattern6_seed42",
+      "radius": 1,
+      "hidden_patterns": [
+        6
+      ],
+      "seed": 42,
+      "k_neighbors": 7,
+      "final_holdout_accuracy": 0.0,
+      "final_other_accuracy": 1.0,
+      "holdout_correct": 0,
+      "holdout_total": 25248,
+      "visible_correct": 176752,
+      "visible_total": 176752,
+      "num_epochs": 0,
+      "unroll_mode": "knn_baseline"
+    }
+  ]
+}

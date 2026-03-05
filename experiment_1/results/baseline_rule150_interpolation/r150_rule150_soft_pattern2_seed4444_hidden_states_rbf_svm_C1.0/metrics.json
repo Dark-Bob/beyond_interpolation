@@ -1,0 +1,15 @@
+{
+  "name": "r150_rule150_soft_pattern2_seed4444_hidden_states_rbf_svm_C1.0",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    2
+  ],
+  "space": "hidden_states",
+  "method": "rbf_svm_C1.0",
+  "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+  "transformer_holdout_accuracy": 1.0,
+  "final_holdout_accuracy": 0.9766088815008311,
+  "final_other_accuracy": 0.9900698224450304,
+  "holdout_correct": 24675,
+  "holdout_total": 25266
+}

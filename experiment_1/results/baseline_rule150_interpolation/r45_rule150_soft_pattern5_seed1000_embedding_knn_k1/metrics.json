@@ -1,0 +1,15 @@
+{
+  "name": "r45_rule150_soft_pattern5_seed1000_embedding_knn_k1",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    5
+  ],
+  "space": "embedding",
+  "method": "knn_k1",
+  "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+  "transformer_holdout_accuracy": 0.9550566231306475,
+  "final_holdout_accuracy": 0.3819200568204238,
+  "final_other_accuracy": 0.5145451354885456,
+  "holdout_correct": 9679,
+  "holdout_total": 25343
+}

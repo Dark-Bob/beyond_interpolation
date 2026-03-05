@@ -1,0 +1,30 @@
+"""
+Shared constants for cellular automata experiments.
+"""
+
+# Training defaults
+DEFAULT_EPOCHS = 50
+EXTENDED_EPOCHS = 220
+GUMBEL_ANNEAL_EPOCHS = 300  # Gumbel schedule stretched over 300; training stops at 220
+DEFAULT_NUM_STEPS = 4  # Timesteps to unroll (t+1 through t+4)
+DEFAULT_SEEDS = [42, 123, 456, 789, 1000, 1111, 2222, 3333, 4444, 5555]
+
+# Model defaults
+DEFAULT_WIDTH = 101
+DEFAULT_EMBEDDING_DIM = 64
+DEFAULT_NUM_HEADS = 4
+DEFAULT_NUM_LAYERS = 2
+DEFAULT_FEEDFORWARD_DIM = 128
+DEFAULT_DROPOUT = 0.1
+
+# Data defaults
+DEFAULT_TRAIN_SAMPLES = 20000
+DEFAULT_TEST_SAMPLES = 2000
+
+# Gumbel-sigmoid annealing
+DEFAULT_GUMBEL_START_TEMP = 2.0
+DEFAULT_GUMBEL_END_TEMP = 0.5
+
+# Training
+DEFAULT_BATCH_SIZE = 128
+DEFAULT_LEARNING_RATE = 1e-3

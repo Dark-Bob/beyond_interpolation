@@ -1,0 +1,35 @@
+{
+  "num_models": 3,
+  "models": [
+    {
+      "hidden_pattern": 0,
+      "model_path": "results/rule30_soft/rule30_soft_pattern0_seed4444/model.pt",
+      "xor_accuracy": 0.875,
+      "two_stage_decomposition": "N/A",
+      "two_stage_separation": 1.9801307916641235,
+      "attention_neighbor_ratio": 0.6766189746558666,
+      "input_attribution_neighbor_ratio": 0.6790400743484497,
+      "baseline_accuracy": 1.0
+    },
+    {
+      "hidden_pattern": 5,
+      "model_path": "results/rule30_soft/rule30_soft_pattern5_seed3333/model.pt",
+      "xor_accuracy": 0.625,
+      "two_stage_decomposition": "N/A",
+      "two_stage_separation": 1.7398200035095215,
+      "attention_neighbor_ratio": 0.3234605290926993,
+      "input_attribution_neighbor_ratio": 0.5226502418518066,
+      "baseline_accuracy": 0.9999215624754882
+    },
+    {
+      "hidden_pattern": 6,
+      "model_path": "results/rule30_soft/rule30_soft_pattern6_seed1000/model.pt",
+      "xor_accuracy": 1.0,
+      "two_stage_decomposition": "N/A",
+      "two_stage_separation": 2.001646041870117,
+      "attention_neighbor_ratio": 0.4963062843307853,
+      "input_attribution_neighbor_ratio": 0.4925474524497986,
+      "baseline_accuracy": 1.0
+    }
+  ]
+}

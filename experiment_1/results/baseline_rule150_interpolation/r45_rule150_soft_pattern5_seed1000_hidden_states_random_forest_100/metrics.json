@@ -1,0 +1,15 @@
+{
+  "name": "r45_rule150_soft_pattern5_seed1000_hidden_states_random_forest_100",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    5
+  ],
+  "space": "hidden_states",
+  "method": "random_forest_100",
+  "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1000/model.pt",
+  "transformer_holdout_accuracy": 0.9550566231306475,
+  "final_holdout_accuracy": 0.9968038511620566,
+  "final_other_accuracy": 1.0,
+  "holdout_correct": 25262,
+  "holdout_total": 25343
+}

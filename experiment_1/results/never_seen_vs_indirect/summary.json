@@ -1,0 +1,69 @@
+{
+  "experiment": "never_seen_vs_indirect",
+  "num_patterns_tested": 7,
+  "results": [
+    {
+      "pattern": 13,
+      "bits": "01101",
+      "true_output": 0,
+      "indirect": 0.9990467111534795,
+      "never_seen": 0.8183372183372183,
+      "gap": 0.18070949281626125
+    },
+    {
+      "pattern": 17,
+      "bits": "10001",
+      "true_output": 1,
+      "indirect": 1.0,
+      "never_seen": 0.970550576184379,
+      "gap": 0.02944942381562099
+    },
+    {
+      "pattern": 11,
+      "bits": "01011",
+      "true_output": 0,
+      "indirect": 1.0,
+      "never_seen": 0.9998390471591824,
+      "gap": 0.00016095284081762973
+    },
+    {
+      "pattern": 24,
+      "bits": "11000",
+      "true_output": 1,
+      "indirect": 1.0,
+      "never_seen": 0.9998444790046657,
+      "gap": 0.00015552099533433505
+    },
+    {
+      "pattern": 10,
+      "bits": "01010",
+      "true_output": 0,
+      "indirect": 1.0,
+      "never_seen": 1.0,
+      "gap": 0.0
+    },
+    {
+      "pattern": 12,
+      "bits": "01100",
+      "true_output": 0,
+      "indirect": 1.0,
+      "never_seen": 1.0,
+      "gap": 0.0
+    },
+    {
+      "pattern": 16,
+      "bits": "10000",
+      "true_output": 0,
+      "indirect": 0.030584683825865905,
+      "never_seen": 0.031016209476309228,
+      "gap": -0.0004315256504433228
+    }
+  ],
+  "aggregate": {
+    "indirect_mean": 0.8613759135684779,
+    "indirect_std": 0.3391692587610841,
+    "never_seen_mean": 0.831369647165965,
+    "never_seen_std": 0.3324680220747919,
+    "mean_gap": 0.030006266402512916
+  }
+}

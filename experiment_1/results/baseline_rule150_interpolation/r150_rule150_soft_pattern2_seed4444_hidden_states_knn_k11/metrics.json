@@ -1,0 +1,15 @@
+{
+  "name": "r150_rule150_soft_pattern2_seed4444_hidden_states_knn_k11",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    2
+  ],
+  "space": "hidden_states",
+  "method": "knn_k11",
+  "model_path": "results/rule150_soft/rule150_soft_pattern2_seed4444/model.pt",
+  "transformer_holdout_accuracy": 1.0,
+  "final_holdout_accuracy": 0.9684160531940157,
+  "final_other_accuracy": 0.9971256238188464,
+  "holdout_correct": 24468,
+  "holdout_total": 25266
+}

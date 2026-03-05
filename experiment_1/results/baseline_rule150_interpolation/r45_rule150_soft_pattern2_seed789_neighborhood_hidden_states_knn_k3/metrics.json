@@ -1,0 +1,15 @@
+{
+  "name": "r45_rule150_soft_pattern2_seed789_neighborhood_hidden_states_knn_k3",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    2
+  ],
+  "space": "neighborhood_hidden_states",
+  "method": "knn_k3",
+  "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+  "transformer_holdout_accuracy": 0.9684160531940157,
+  "final_holdout_accuracy": 0.8995488007599145,
+  "final_other_accuracy": 1.0,
+  "holdout_correct": 22728,
+  "holdout_total": 25266
+}

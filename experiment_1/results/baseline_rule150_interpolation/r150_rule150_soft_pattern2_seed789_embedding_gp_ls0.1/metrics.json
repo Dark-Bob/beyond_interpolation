@@ -1,0 +1,15 @@
+{
+  "name": "r150_rule150_soft_pattern2_seed789_embedding_gp_ls0.1",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    2
+  ],
+  "space": "embedding",
+  "method": "gp_ls0.1",
+  "model_path": "results/rule150_soft/rule150_soft_pattern2_seed789/model.pt",
+  "transformer_holdout_accuracy": 0.9684160531940157,
+  "final_holdout_accuracy": 0.0898836380907148,
+  "final_other_accuracy": 0.5601468874127219,
+  "holdout_correct": 2271,
+  "holdout_total": 25266
+}

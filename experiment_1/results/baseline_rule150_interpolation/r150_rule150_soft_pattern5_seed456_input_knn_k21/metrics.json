@@ -1,0 +1,15 @@
+{
+  "name": "r150_rule150_soft_pattern5_seed456_input_knn_k21",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    5
+  ],
+  "space": "input",
+  "method": "knn_k21",
+  "model_path": null,
+  "transformer_holdout_accuracy": 1.0,
+  "final_holdout_accuracy": 0.0,
+  "final_other_accuracy": 1.0,
+  "holdout_correct": 0,
+  "holdout_total": 25388
+}

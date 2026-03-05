@@ -1,0 +1,78 @@
+{
+  "rule_function": "radius2_rule_d",
+  "radius": 2,
+  "hidden_patterns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "num_hidden": 8,
+  "unroll_mode": "gumbel",
+  "mask_all_steps": true,
+  "num_steps": 4,
+  "num_epochs": 50,
+  "actual_epochs": 1,
+  "early_stopped": true,
+  "early_stopping_threshold": 0.99,
+  "best_epoch": 1,
+  "best_holdout_accuracy": 1.0,
+  "width": 101,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "gumbel_start_temp": 2.0,
+  "gumbel_end_temp": 0.5,
+  "seed": 42,
+  "final_holdout_accuracy": 1.0,
+  "final_other_accuracy": 1.0,
+  "step_accuracies": {
+    "t1": 1.0,
+    "t2": 1.0,
+    "t3": 1.0,
+    "t4": 1.0
+  },
+  "epoch_losses": [
+    0.9851565334747937
+  ],
+  "holdout_history": [
+    {
+      "epoch": 1,
+      "holdout": 1.0,
+      "other": 1.0
+    }
+  ],
+  "temperatures": [
+    2.0
+  ],
+  "mask_coverage": [
+    {
+      "epoch": 1,
+      "steps": {
+        "t1": {
+          "hidden": 504921,
+          "total": 2020000,
+          "pct_hidden": 0.2499608910891089
+        },
+        "t2": {
+          "hidden": 568752,
+          "total": 2020000,
+          "pct_hidden": 0.281560396039604
+        },
+        "t3": {
+          "hidden": 667571,
+          "total": 2020000,
+          "pct_hidden": 0.33048069306930694
+        },
+        "t4": {
+          "hidden": 640901,
+          "total": 2020000,
+          "pct_hidden": 0.3172777227722772
+        }
+      }
+    }
+  ]
+}

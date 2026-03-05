@@ -1,0 +1,82 @@
+{
+  "config": {
+    "indirect_patterns": [
+      0,
+      1
+    ],
+    "never_seen_patterns": [
+      11
+    ],
+    "visible_patterns": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "seed": 42,
+    "max_timestep_filter": 2
+  },
+  "data_stats": {
+    "train_sequences": 20000,
+    "test_sequences": 2000
+  },
+  "accuracies": {
+    "visible": 1.0,
+    "indirect": 1.0,
+    "never_seen": 0.9998390471591824
+  },
+  "mechanistic_metrics": {
+    "visible": {
+      "cosine_to_visible": 1.0,
+      "mean_sample_cosine": 0.4728530943393707,
+      "std_sample_cosine": 0.5507383942604065,
+      "mean_logit_magnitude": 6.395238399505615,
+      "std_logit_magnitude": 1.0869585275650024,
+      "accuracy": 1.0,
+      "num_samples": 183199
+    },
+    "indirect": {
+      "cosine_to_visible": -0.8410030603408813,
+      "mean_sample_cosine": -0.7468678951263428,
+      "std_sample_cosine": 0.08686167746782303,
+      "mean_logit_magnitude": 4.732332706451416,
+      "std_logit_magnitude": 1.1635642051696777,
+      "accuracy": 1.0,
+      "num_samples": 12588
+    },
+    "never_seen": {
+      "cosine_to_visible": -0.02858346700668335,
+      "mean_sample_cosine": -0.027793975546956062,
+      "std_sample_cosine": 0.05496716871857643,
+      "mean_logit_magnitude": 2.6960771083831787,
+      "std_logit_magnitude": 0.32059773802757263,
+      "accuracy": 0.9998390471591824,
+      "num_samples": 6213
+    }
+  }
+}

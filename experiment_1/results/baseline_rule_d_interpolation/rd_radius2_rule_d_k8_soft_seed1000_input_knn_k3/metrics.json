@@ -1,0 +1,22 @@
+{
+  "name": "rd_radius2_rule_d_k8_soft_seed1000_input_knn_k3",
+  "rule_function": "radius2_rule_d",
+  "hidden_patterns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "space": "input",
+  "method": "knn_k3",
+  "model_path": null,
+  "transformer_holdout_accuracy": 0.9637858780738515,
+  "final_holdout_accuracy": 0.0,
+  "final_other_accuracy": 1.0,
+  "holdout_correct": 0,
+  "holdout_total": 50995
+}

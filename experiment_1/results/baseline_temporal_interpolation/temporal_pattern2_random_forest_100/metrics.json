@@ -1,0 +1,16 @@
+{
+  "name": "temporal_pattern2_random_forest_100",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    2
+  ],
+  "space": "temporal",
+  "method": "random_forest_100",
+  "final_holdout_accuracy": 0.08435,
+  "final_other_accuracy": 0.9999,
+  "holdout_correct": 8435,
+  "holdout_total": 100000,
+  "train_total": 200000,
+  "test_total": 100000,
+  "feature_dim": 103
+}

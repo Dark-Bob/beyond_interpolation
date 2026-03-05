@@ -1,0 +1,15 @@
+{
+  "name": "r45_rule150_soft_pattern5_seed1111_hidden_states_gp_ls0.1",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    5
+  ],
+  "space": "hidden_states",
+  "method": "gp_ls0.1",
+  "model_path": "results/rule150_soft/rule150_soft_pattern5_seed1111/model.pt",
+  "transformer_holdout_accuracy": 0.9502821291875468,
+  "final_holdout_accuracy": 0.8230007190221299,
+  "final_other_accuracy": 0.9966603754393499,
+  "holdout_correct": 20603,
+  "holdout_total": 25034
+}

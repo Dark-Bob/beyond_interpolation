@@ -1,0 +1,22 @@
+{
+  "name": "rd_radius2_rule_d_k8_soft_seed4444_hidden_states_knn_k1",
+  "rule_function": "radius2_rule_d",
+  "hidden_patterns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "space": "hidden_states",
+  "method": "knn_k1",
+  "model_path": "results/radius2_rule_d_k8_soft/radius2_rule_d_k8_soft_seed4444/model.pt",
+  "transformer_holdout_accuracy": 0.9746580216652171,
+  "final_holdout_accuracy": 0.9560370048232782,
+  "final_other_accuracy": 0.9953042031014715,
+  "holdout_correct": 48364,
+  "holdout_total": 50588
+}

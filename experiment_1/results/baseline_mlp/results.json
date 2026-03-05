@@ -1,0 +1,786 @@
+{
+  "experiment_name": "baseline_mlp",
+  "generated": "2026-02-10T03:05:09.809985",
+  "runs": [
+    {
+      "radius": 2,
+      "hidden_patterns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "num_hidden": 8,
+      "unroll_mode": "gumbel",
+      "mask_all_steps": true,
+      "num_steps": 4,
+      "num_epochs": 50,
+      "actual_epochs": 1,
+      "early_stopped": true,
+      "early_stopping_threshold": 0.99,
+      "best_epoch": 1,
+      "best_holdout_accuracy": 1.0,
+      "width": 101,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "gumbel_start_temp": 2.0,
+      "gumbel_end_temp": 0.5,
+      "seed": 42,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "step_accuracies": {
+        "t1": 1.0,
+        "t2": 1.0,
+        "t3": 1.0,
+        "t4": 1.0
+      },
+      "epoch_losses": [
+        0.9851565334747937
+      ],
+      "holdout_history": [
+        {
+          "epoch": 1,
+          "holdout": 1.0,
+          "other": 1.0
+        }
+      ],
+      "temperatures": [
+        2.0
+      ],
+      "mask_coverage": [
+        {
+          "epoch": 1,
+          "steps": {
+            "t1": {
+              "hidden": 504921,
+              "total": 2020000,
+              "pct_hidden": 0.2499608910891089
+            },
+            "t2": {
+              "hidden": 568752,
+              "total": 2020000,
+              "pct_hidden": 0.281560396039604
+            },
+            "t3": {
+              "hidden": 667571,
+              "total": 2020000,
+              "pct_hidden": 0.33048069306930694
+            },
+            "t4": {
+              "hidden": 640901,
+              "total": 2020000,
+              "pct_hidden": 0.3172777227722772
+            }
+          }
+        }
+      ],
+      "name": "baseline_mlp_seed42"
+    },
+    {
+      "radius": 2,
+      "hidden_patterns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "num_hidden": 8,
+      "unroll_mode": "gumbel",
+      "mask_all_steps": true,
+      "num_steps": 4,
+      "num_epochs": 50,
+      "actual_epochs": 1,
+      "early_stopped": true,
+      "early_stopping_threshold": 0.99,
+      "best_epoch": 1,
+      "best_holdout_accuracy": 1.0,
+      "width": 101,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "gumbel_start_temp": 2.0,
+      "gumbel_end_temp": 0.5,
+      "seed": 123,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "step_accuracies": {
+        "t1": 1.0,
+        "t2": 1.0,
+        "t3": 1.0,
+        "t4": 1.0
+      },
+      "epoch_losses": [
+        1.057161434525016
+      ],
+      "holdout_history": [
+        {
+          "epoch": 1,
+          "holdout": 1.0,
+          "other": 1.0
+        }
+      ],
+      "temperatures": [
+        2.0
+      ],
+      "mask_coverage": [
+        {
+          "epoch": 1,
+          "steps": {
+            "t1": {
+              "hidden": 505487,
+              "total": 2020000,
+              "pct_hidden": 0.2502410891089109
+            },
+            "t2": {
+              "hidden": 568310,
+              "total": 2020000,
+              "pct_hidden": 0.2813415841584158
+            },
+            "t3": {
+              "hidden": 664636,
+              "total": 2020000,
+              "pct_hidden": 0.3290277227722772
+            },
+            "t4": {
+              "hidden": 641004,
+              "total": 2020000,
+              "pct_hidden": 0.3173287128712871
+            }
+          }
+        }
+      ],
+      "name": "baseline_mlp_seed123"
+    },
+    {
+      "radius": 2,
+      "hidden_patterns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "num_hidden": 8,
+      "unroll_mode": "gumbel",
+      "mask_all_steps": true,
+      "num_steps": 4,
+      "num_epochs": 50,
+      "actual_epochs": 1,
+      "early_stopped": true,
+      "early_stopping_threshold": 0.99,
+      "best_epoch": 1,
+      "best_holdout_accuracy": 1.0,
+      "width": 101,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "gumbel_start_temp": 2.0,
+      "gumbel_end_temp": 0.5,
+      "seed": 456,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "step_accuracies": {
+        "t1": 1.0,
+        "t2": 1.0,
+        "t3": 1.0,
+        "t4": 1.0
+      },
+      "epoch_losses": [
+        1.1099790020328264
+      ],
+      "holdout_history": [
+        {
+          "epoch": 1,
+          "holdout": 1.0,
+          "other": 1.0
+        }
+      ],
+      "temperatures": [
+        2.0
+      ],
+      "mask_coverage": [
+        {
+          "epoch": 1,
+          "steps": {
+            "t1": {
+              "hidden": 505317,
+              "total": 2020000,
+              "pct_hidden": 0.2501569306930693
+            },
+            "t2": {
+              "hidden": 569038,
+              "total": 2020000,
+              "pct_hidden": 0.2817019801980198
+            },
+            "t3": {
+              "hidden": 665708,
+              "total": 2020000,
+              "pct_hidden": 0.3295584158415842
+            },
+            "t4": {
+              "hidden": 640527,
+              "total": 2020000,
+              "pct_hidden": 0.31709257425742576
+            }
+          }
+        }
+      ],
+      "name": "baseline_mlp_seed456"
+    },
+    {
+      "radius": 2,
+      "hidden_patterns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "num_hidden": 8,
+      "unroll_mode": "gumbel",
+      "mask_all_steps": true,
+      "num_steps": 4,
+      "num_epochs": 50,
+      "actual_epochs": 1,
+      "early_stopped": true,
+      "early_stopping_threshold": 0.99,
+      "best_epoch": 1,
+      "best_holdout_accuracy": 1.0,
+      "width": 101,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "gumbel_start_temp": 2.0,
+      "gumbel_end_temp": 0.5,
+      "seed": 1000,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "step_accuracies": {
+        "t1": 1.0,
+        "t2": 1.0,
+        "t3": 1.0,
+        "t4": 1.0
+      },
+      "epoch_losses": [
+        0.9940317076320202
+      ],
+      "holdout_history": [
+        {
+          "epoch": 1,
+          "holdout": 1.0,
+          "other": 1.0
+        }
+      ],
+      "temperatures": [
+        2.0
+      ],
+      "mask_coverage": [
+        {
+          "epoch": 1,
+          "steps": {
+            "t1": {
+              "hidden": 503720,
+              "total": 2020000,
+              "pct_hidden": 0.24936633663366337
+            },
+            "t2": {
+              "hidden": 567480,
+              "total": 2020000,
+              "pct_hidden": 0.28093069306930696
+            },
+            "t3": {
+              "hidden": 666935,
+              "total": 2020000,
+              "pct_hidden": 0.3301658415841584
+            },
+            "t4": {
+              "hidden": 641674,
+              "total": 2020000,
+              "pct_hidden": 0.31766039603960394
+            }
+          }
+        }
+      ],
+      "name": "baseline_mlp_seed1000"
+    },
+    {
+      "radius": 2,
+      "hidden_patterns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "num_hidden": 8,
+      "unroll_mode": "gumbel",
+      "mask_all_steps": true,
+      "num_steps": 4,
+      "num_epochs": 50,
+      "actual_epochs": 1,
+      "early_stopped": true,
+      "early_stopping_threshold": 0.99,
+      "best_epoch": 1,
+      "best_holdout_accuracy": 1.0,
+      "width": 101,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "gumbel_start_temp": 2.0,
+      "gumbel_end_temp": 0.5,
+      "seed": 789,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "step_accuracies": {
+        "t1": 1.0,
+        "t2": 1.0,
+        "t3": 1.0,
+        "t4": 1.0
+      },
+      "epoch_losses": [
+        1.015017241100146
+      ],
+      "holdout_history": [
+        {
+          "epoch": 1,
+          "holdout": 1.0,
+          "other": 1.0
+        }
+      ],
+      "temperatures": [
+        2.0
+      ],
+      "mask_coverage": [
+        {
+          "epoch": 1,
+          "steps": {
+            "t1": {
+              "hidden": 505212,
+              "total": 2020000,
+              "pct_hidden": 0.2501049504950495
+            },
+            "t2": {
+              "hidden": 569020,
+              "total": 2020000,
+              "pct_hidden": 0.28169306930693067
+            },
+            "t3": {
+              "hidden": 666369,
+              "total": 2020000,
+              "pct_hidden": 0.32988564356435646
+            },
+            "t4": {
+              "hidden": 642277,
+              "total": 2020000,
+              "pct_hidden": 0.31795891089108913
+            }
+          }
+        }
+      ],
+      "name": "baseline_mlp_seed789"
+    },
+    {
+      "radius": 2,
+      "hidden_patterns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "num_hidden": 8,
+      "unroll_mode": "gumbel",
+      "mask_all_steps": true,
+      "num_steps": 4,
+      "num_epochs": 50,
+      "actual_epochs": 1,
+      "early_stopped": true,
+      "early_stopping_threshold": 0.99,
+      "best_epoch": 1,
+      "best_holdout_accuracy": 1.0,
+      "width": 101,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "gumbel_start_temp": 2.0,
+      "gumbel_end_temp": 0.5,
+      "seed": 1111,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "step_accuracies": {
+        "t1": 1.0,
+        "t2": 1.0,
+        "t3": 1.0,
+        "t4": 1.0
+      },
+      "epoch_losses": [
+        0.9864315389070488
+      ],
+      "holdout_history": [
+        {
+          "epoch": 1,
+          "holdout": 1.0,
+          "other": 1.0
+        }
+      ],
+      "temperatures": [
+        2.0
+      ],
+      "mask_coverage": [
+        {
+          "epoch": 1,
+          "steps": {
+            "t1": {
+              "hidden": 505039,
+              "total": 2020000,
+              "pct_hidden": 0.2500193069306931
+            },
+            "t2": {
+              "hidden": 568680,
+              "total": 2020000,
+              "pct_hidden": 0.2815247524752475
+            },
+            "t3": {
+              "hidden": 666912,
+              "total": 2020000,
+              "pct_hidden": 0.33015445544554456
+            },
+            "t4": {
+              "hidden": 641626,
+              "total": 2020000,
+              "pct_hidden": 0.31763663366336636
+            }
+          }
+        }
+      ],
+      "name": "baseline_mlp_seed1111"
+    },
+    {
+      "radius": 2,
+      "hidden_patterns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "num_hidden": 8,
+      "unroll_mode": "gumbel",
+      "mask_all_steps": true,
+      "num_steps": 4,
+      "num_epochs": 50,
+      "actual_epochs": 1,
+      "early_stopped": true,
+      "early_stopping_threshold": 0.99,
+      "best_epoch": 1,
+      "best_holdout_accuracy": 1.0,
+      "width": 101,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "gumbel_start_temp": 2.0,
+      "gumbel_end_temp": 0.5,
+      "seed": 2222,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "step_accuracies": {
+        "t1": 1.0,
+        "t2": 1.0,
+        "t3": 1.0,
+        "t4": 1.0
+      },
+      "epoch_losses": [
+        1.01856647758147
+      ],
+      "holdout_history": [
+        {
+          "epoch": 1,
+          "holdout": 1.0,
+          "other": 1.0
+        }
+      ],
+      "temperatures": [
+        2.0
+      ],
+      "mask_coverage": [
+        {
+          "epoch": 1,
+          "steps": {
+            "t1": {
+              "hidden": 504882,
+              "total": 2020000,
+              "pct_hidden": 0.24994158415841583
+            },
+            "t2": {
+              "hidden": 568317,
+              "total": 2020000,
+              "pct_hidden": 0.2813450495049505
+            },
+            "t3": {
+              "hidden": 665211,
+              "total": 2020000,
+              "pct_hidden": 0.32931237623762377
+            },
+            "t4": {
+              "hidden": 640159,
+              "total": 2020000,
+              "pct_hidden": 0.31691039603960397
+            }
+          }
+        }
+      ],
+      "name": "baseline_mlp_seed2222"
+    },
+    {
+      "radius": 2,
+      "hidden_patterns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "num_hidden": 8,
+      "unroll_mode": "gumbel",
+      "mask_all_steps": true,
+      "num_steps": 4,
+      "num_epochs": 50,
+      "actual_epochs": 1,
+      "early_stopped": true,
+      "early_stopping_threshold": 0.99,
+      "best_epoch": 1,
+      "best_holdout_accuracy": 1.0,
+      "width": 101,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "gumbel_start_temp": 2.0,
+      "gumbel_end_temp": 0.5,
+      "seed": 4444,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "step_accuracies": {
+        "t1": 1.0,
+        "t2": 1.0,
+        "t3": 1.0,
+        "t4": 1.0
+      },
+      "epoch_losses": [
+        0.9561609810308678
+      ],
+      "holdout_history": [
+        {
+          "epoch": 1,
+          "holdout": 1.0,
+          "other": 1.0
+        }
+      ],
+      "temperatures": [
+        2.0
+      ],
+      "mask_coverage": [
+        {
+          "epoch": 1,
+          "steps": {
+            "t1": {
+              "hidden": 504725,
+              "total": 2020000,
+              "pct_hidden": 0.2498638613861386
+            },
+            "t2": {
+              "hidden": 568941,
+              "total": 2020000,
+              "pct_hidden": 0.2816539603960396
+            },
+            "t3": {
+              "hidden": 666001,
+              "total": 2020000,
+              "pct_hidden": 0.32970346534653466
+            },
+            "t4": {
+              "hidden": 642100,
+              "total": 2020000,
+              "pct_hidden": 0.3178712871287129
+            }
+          }
+        }
+      ],
+      "name": "baseline_mlp_seed4444"
+    },
+    {
+      "radius": 2,
+      "hidden_patterns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "num_hidden": 8,
+      "unroll_mode": "gumbel",
+      "mask_all_steps": true,
+      "num_steps": 4,
+      "num_epochs": 50,
+      "actual_epochs": 1,
+      "early_stopped": true,
+      "early_stopping_threshold": 0.99,
+      "best_epoch": 1,
+      "best_holdout_accuracy": 1.0,
+      "width": 101,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "gumbel_start_temp": 2.0,
+      "gumbel_end_temp": 0.5,
+      "seed": 5555,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "step_accuracies": {
+        "t1": 1.0,
+        "t2": 1.0,
+        "t3": 1.0,
+        "t4": 1.0
+      },
+      "epoch_losses": [
+        1.0444250222159086
+      ],
+      "holdout_history": [
+        {
+          "epoch": 1,
+          "holdout": 1.0,
+          "other": 1.0
+        }
+      ],
+      "temperatures": [
+        2.0
+      ],
+      "mask_coverage": [
+        {
+          "epoch": 1,
+          "steps": {
+            "t1": {
+              "hidden": 504903,
+              "total": 2020000,
+              "pct_hidden": 0.2499519801980198
+            },
+            "t2": {
+              "hidden": 568498,
+              "total": 2020000,
+              "pct_hidden": 0.2814346534653465
+            },
+            "t3": {
+              "hidden": 665532,
+              "total": 2020000,
+              "pct_hidden": 0.3294712871287129
+            },
+            "t4": {
+              "hidden": 641309,
+              "total": 2020000,
+              "pct_hidden": 0.31747970297029704
+            }
+          }
+        }
+      ],
+      "name": "baseline_mlp_seed5555"
+    },
+    {
+      "radius": 2,
+      "hidden_patterns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "num_hidden": 8,
+      "unroll_mode": "gumbel",
+      "mask_all_steps": true,
+      "num_steps": 4,
+      "num_epochs": 50,
+      "actual_epochs": 1,
+      "early_stopped": true,
+      "early_stopping_threshold": 0.99,
+      "best_epoch": 1,
+      "best_holdout_accuracy": 1.0,
+      "width": 101,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "gumbel_start_temp": 2.0,
+      "gumbel_end_temp": 0.5,
+      "seed": 3333,
+      "final_holdout_accuracy": 1.0,
+      "final_other_accuracy": 1.0,
+      "step_accuracies": {
+        "t1": 1.0,
+        "t2": 1.0,
+        "t3": 1.0,
+        "t4": 1.0
+      },
+      "epoch_losses": [
+        0.9993287603575499
+      ],
+      "holdout_history": [
+        {
+          "epoch": 1,
+          "holdout": 1.0,
+          "other": 1.0
+        }
+      ],
+      "temperatures": [
+        2.0
+      ],
+      "mask_coverage": [
+        {
+          "epoch": 1,
+          "steps": {
+            "t1": {
+              "hidden": 506246,
+              "total": 2020000,
+              "pct_hidden": 0.25061683168316834
+            },
+            "t2": {
+              "hidden": 569450,
+              "total": 2020000,
+              "pct_hidden": 0.2819059405940594
+            },
+            "t3": {
+              "hidden": 667738,
+              "total": 2020000,
+              "pct_hidden": 0.3305633663366337
+            },
+            "t4": {
+              "hidden": 642147,
+              "total": 2020000,
+              "pct_hidden": 0.31789455445544557
+            }
+          }
+        }
+      ],
+      "name": "baseline_mlp_seed3333"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "solver_pattern5_steps2",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    5
+  ],
+  "num_steps": 2,
+  "num_samples": 1000,
+  "samples_with_hidden": 1000,
+  "unique_solution_rate": 1.0,
+  "correct_solution_rate": 1.0,
+  "unique_samples": 1000,
+  "correct_samples": 1000,
+  "mean_hidden_positions": 12.5,
+  "mean_constraints": 31.329,
+  "mean_rank": 12.5
+}

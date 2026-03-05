@@ -1,0 +1,9 @@
+{
+  "experiment": "mechanistic_signature_pattern13",
+  "num_seeds": 4,
+  "indirect_mean": 0.7405664124563076,
+  "indirect_std": 0.417032472583785,
+  "never_seen_mean": 0.693978243978244,
+  "never_seen_std": 0.08613517978537266,
+  "gap": 0.046588168478063574
+}

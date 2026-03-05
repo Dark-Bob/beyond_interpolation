@@ -1,0 +1,16 @@
+{
+  "name": "temporal_pattern5_knn_k5",
+  "rule_function": "rule150",
+  "hidden_patterns": [
+    5
+  ],
+  "space": "temporal",
+  "method": "knn_k5",
+  "final_holdout_accuracy": 0.36117,
+  "final_other_accuracy": 0.6998,
+  "holdout_correct": 36117,
+  "holdout_total": 100000,
+  "train_total": 200000,
+  "test_total": 100000,
+  "feature_dim": 103
+}
