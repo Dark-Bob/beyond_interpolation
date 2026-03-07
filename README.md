@@ -17,7 +17,7 @@ We construct tasks where interpolation provably fails and show that standard tra
 The CA result is a mathematical impossibility result for interpolation: XOR is linearly inseparable, so nearest-neighbour predictors provably achieve 0% on the held-out region. The transformer recovers the rule via constraint propagation through multi-step prediction.
 
 ![Interpolation levels](figures/interpolation_levels.png)
-*Interpolation accuracy across five representation levels for Rule 150. Input space and neighbourhood embeddings: provably 0%. After transformer layers: 94–100%. The function is constructed de novo by computation.*
+*Interpolation accuracy across five representation levels for Rule 150. Input space: provably 0%. Neighbourhood embeddings: empirically 0% (provably 0% after conditioning on position; see appendix). After transformer layers: 94–100%. The function is constructed de novo by computation.*
 
 ## Mechanistic Evidence
 
@@ -70,7 +70,7 @@ python run_coverage.py --workers 5 --epochs 80
 python baselines.py --holdout "^|" --seed 42
 
 # Run mechanistic interpretability analysis
-python mech_interp.py --holdout "^|" --seed 42
+python mech_interp.py --model_dir results/holdout_xor_or_seed_42_full_familiar --holdout "^|" --seed 42
 ```
 
 Results are saved to `experiment_2/results/` as JSON files.
