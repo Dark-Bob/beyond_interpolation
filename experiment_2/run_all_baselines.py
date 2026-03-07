@@ -1,10 +1,9 @@
 """
-Run baselines for all 49 holdout pairs (or just those with completed coverage results).
+Run baselines for all 49 holdout pairs in parallel, skipping existing results.
 
 Usage:
-    python run_all_baselines.py                    # all 49
-    python run_all_baselines.py --completed-only   # only holdouts with coverage results
-    python run_all_baselines.py --dry-run           # just show what would run
+    python run_all_baselines.py --workers 5     # run with 5 parallel workers
+    python run_all_baselines.py --dry-run       # just show what would run
 """
 
 import argparse
@@ -14,72 +13,74 @@ import os
 import subprocess
 import sys
 import time
+from concurrent.futures import ProcessPoolExecutor, as_completed
 
-from config import ALL_CHAINS
-
-
-def get_completed_holdouts():
-    """Find holdouts that have at least one coverage result."""
-    holdouts = set()
-    for path in glob.glob('results/holdout_*_full_familiar/results.json'):
-        dirname = os.path.basename(os.path.dirname(path))
-        h = dirname.split('holdout_')[1].split('_seed_')[0]
-        holdouts.add(h)
-    return sorted(holdouts)
+from config import ALL_CHAINS, safe_chain_name
 
 
 def get_existing_baselines():
     """Find holdouts that already have baseline results."""
     done = set()
     for path in glob.glob('results/baselines/baselines_*.json'):
-        h = os.path.basename(path).replace('baselines_', '').replace('.json', '')
-        done.add(h)
+        safe_name = os.path.basename(path).replace('baselines_', '').replace('.json', '')
+        done.add(safe_name)
     return done
+
+
+def run_one(holdout, seed):
+    """Run baselines for a single holdout via subprocess."""
+    result = subprocess.run(
+        [sys.executable, 'baselines.py', '--holdout', holdout, '--seed', str(seed)],
+        capture_output=True, text=True,
+    )
+    return holdout, result.returncode, result.stdout, result.stderr
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('--completed-only', action='store_true',
-                        help='Only run for holdouts with coverage results')
+    parser.add_argument('--workers', type=int, default=5)
     parser.add_argument('--dry-run', action='store_true')
     parser.add_argument('--seed', type=int, default=42)
     args = parser.parse_args()
 
-    if args.completed_only:
-        holdouts = get_completed_holdouts()
-    else:
-        holdouts = sorted(ALL_CHAINS)
-
+    holdouts = sorted(set(ALL_CHAINS))
     existing = get_existing_baselines()
-    todo = [h for h in holdouts if h not in existing]
+    todo = [h for h in holdouts if safe_chain_name(h) not in existing]
 
     print(f'Total holdouts: {len(holdouts)}')
-    print(f'Already done: {len(existing)} ({", ".join(sorted(existing))})')
+    print(f'Already done: {len(existing)}')
     print(f'To run: {len(todo)}')
 
     if args.dry_run:
         for h in todo:
-            print(f'  would run: python baselines.py --holdout "{h}" --seed {args.seed}')
+            print(f'  would run: baselines.py --holdout "{h}"')
         return
 
-    for i, h in enumerate(todo):
-        print(f'\n[{i+1}/{len(todo)}] Running baselines for holdout: {h}')
-        t0 = time.time()
-        result = subprocess.run(
-            [sys.executable, 'baselines.py', '--holdout', h, '--seed', str(args.seed)],
-            capture_output=True, text=True,
-        )
-        elapsed = time.time() - t0
-        if result.returncode != 0:
-            print(f'  FAILED ({elapsed:.0f}s): {result.stderr[-200:]}')
-        else:
-            # Extract summary
-            for line in result.stdout.split('\n'):
-                if 'KRR best' in line or 'KNN' in line or 'MLP' in line:
-                    print(f'  {line.strip()}')
-            print(f'  Done in {elapsed:.0f}s')
+    if not todo:
+        print('All baselines complete.')
+        return
 
-    print(f'\nAll baselines complete. Results in results/baselines/')
+    print(f'Running {len(todo)} holdouts with {args.workers} workers...\n')
+    t0 = time.time()
+
+    with ProcessPoolExecutor(max_workers=args.workers) as pool:
+        futures = {pool.submit(run_one, h, args.seed): h for h in todo}
+        done_count = 0
+        for f in as_completed(futures):
+            holdout, rc, stdout, stderr = f.result()
+            done_count += 1
+            if rc != 0:
+                print(f'  [{done_count}/{len(todo)}] FAILED {holdout}: {stderr[-200:]}')
+            else:
+                # Extract KRR and MLP lines from output
+                summary = []
+                for line in stdout.split('\n'):
+                    if 'Best KRR' in line or 'MLP best holdout' in line:
+                        summary.append(line.strip())
+                print(f'  [{done_count}/{len(todo)}] {holdout}: {"; ".join(summary)}')
+
+    elapsed = time.time() - t0
+    print(f'\nDone in {elapsed/60:.1f} min. Results in results/baselines/')
 
 
 if __name__ == '__main__':

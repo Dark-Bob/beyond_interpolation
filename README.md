@@ -1,6 +1,6 @@
 # Transformers Can Learn Rules They've Never Seen: Proof of Computation Beyond Interpolation.
 
-**Andy Gray**
+**By Andy Gray**
 
 Code for the paper "Transformers Can Learn Rules They've Never Seen: Proof of Computation Beyond Interpolation."
 
@@ -12,8 +12,7 @@ We construct tasks where interpolation provably fails and show that standard tra
 |------------|------|-------------|---------------|---------------|
 | CA (Rule 150) | Held-out XOR pattern | 100% (47/60 converge) | 0% (provable) | KNN, GP, SVM, RF |
 | CA (Rule D, radius-2) | 8 held-out patterns | 96.7% | 0% (provable) | KNN, GP, SVM, RF |
-| Symbolic (^&#124;) | Held-out operator pair | 73.2% | 0% | KNN, MLP |
-| Symbolic (4 holdouts) | Held-out operator pairs | 28–73% | 0–13.8% | KNN, MLP, KRR |
+| Symbolic (49 holdouts) | Held-out operator pairs | up to 78.6% (mean 41.8%) | 0–18.2% | KNN, MLP, KRR |
 
 The CA result is a mathematical impossibility result for interpolation: XOR is linearly inseparable, so nearest-neighbour predictors provably achieve 0% on the held-out region. The transformer recovers the rule via constraint propagation through multi-step prediction.
 
@@ -61,7 +60,7 @@ An encoder-decoder transformer learns compositional chains of two binary operato
 ```bash
 cd experiment_2
 
-# Run canonical holdouts (4 holdouts × 3 conditions × 3 seeds)
+# Run case-study holdouts (4 holdouts × 3 conditions × 3 seeds)
 python run_all.py --workers 4
 
 # Run coverage study (all 49 holdout pairs, full-familiar condition)
@@ -79,7 +78,7 @@ Results are saved to `experiment_2/results/` as JSON files.
 | Script | Purpose |
 |--------|---------|
 | `train.py` | Single training run. Flags: `--holdout`, `--seed`, `--label_only`, `--opaque` |
-| `run_all.py` | Canonical holdouts: 4 pairs × 3 conditions × 3 seeds |
+| `run_all.py` | Case-study holdouts: 4 pairs × 3 conditions × 3 seeds |
 | `run_coverage.py` | Coverage study: all 49 pairs × 3 seeds |
 | `baselines.py` | KNN, MLP, KRR baselines |
 | `mech_interp.py` | Logit lens, cross-attention, input corruption, head ablation |
@@ -90,7 +89,7 @@ All reported numbers can be verified from the `results.json` files:
 
 ```python
 import json
-with open("experiment_2/results/holdout_^|_seed_42_full_familiar/results.json") as f:
+with open("experiment_2/results/holdout_xor_or_seed_42_full_familiar/results.json") as f:
     d = json.load(f)
 print(f"Test-set holdout accuracy: {d['final_holdout_accuracy']:.1%}")
 ```

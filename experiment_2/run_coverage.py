@@ -11,13 +11,13 @@ import json
 import argparse
 import subprocess
 from concurrent.futures import ProcessPoolExecutor, as_completed
-from config import ALL_CHAINS, DEFAULT_SEEDS
+from config import ALL_CHAINS, DEFAULT_SEEDS, safe_chain_name
 
 
 def run_single(holdout, seed, epochs, output_dir):
     """Run a single training job. Returns (holdout, seed, success, message)."""
     # Check if already done
-    run_dir = os.path.join(output_dir, f"holdout_{holdout}_seed_{seed}_full_familiar")
+    run_dir = os.path.join(output_dir, f"holdout_{safe_chain_name(holdout)}_seed_{seed}_full_familiar")
     results_file = os.path.join(run_dir, "results.json")
     if os.path.exists(results_file):
         with open(results_file) as f:
@@ -33,7 +33,7 @@ def run_single(holdout, seed, epochs, output_dir):
     ]
     try:
         result = subprocess.run(
-            cmd, capture_output=True, text=True, timeout=7200,
+            cmd, capture_output=True, text=True,
             cwd=os.path.dirname(os.path.abspath(__file__))
         )
         if result.returncode == 0 and os.path.exists(results_file):
@@ -67,7 +67,7 @@ def main():
 
     # Count existing
     existing = sum(1 for h, s in jobs
-                   if os.path.exists(os.path.join(args.output_dir, f"holdout_{h}_seed_{s}_full_familiar", "results.json")))
+                   if os.path.exists(os.path.join(args.output_dir, f"holdout_{safe_chain_name(h)}_seed_{s}_full_familiar", "results.json")))
     print(f"Already completed: {existing}, Remaining: {len(jobs) - existing}")
     print("=" * 60)
 

@@ -25,12 +25,14 @@ def load_coverage_results(results_dir='results'):
     holdouts = defaultdict(list)
     pattern = os.path.join(results_dir, 'holdout_*_full_familiar', 'results.json')
     for path in glob.glob(pattern):
-        dirname = os.path.basename(os.path.dirname(path))
-        # Parse: holdout_XX_seed_NN_full_familiar
-        parts = dirname.split('_seed_')
-        holdout = parts[0].replace('holdout_', '')
         with open(path) as f:
             d = json.load(f)
+        holdout = d.get('holdout_chain', '')
+        if not holdout:
+            # Fallback: parse from dirname
+            dirname = os.path.basename(os.path.dirname(path))
+            parts = dirname.split('_seed_')
+            holdout = parts[0].replace('holdout_', '')
         acc = d.get('final_holdout_accuracy', d.get('best_holdout_accuracy', 0))
         holdouts[holdout].append(acc)
     return holdouts
@@ -88,9 +90,9 @@ def plot_coverage(holdouts, output_path, show_canonical=True):
     ax.set_xlim(0, 100)
     ax.axvline(x=0, color='black', linewidth=0.5)
 
-    # Add KRR baseline reference (best across any holdout = 13.8%)
-    ax.axvline(x=13.8, color='red', linewidth=1, linestyle='--', alpha=0.7)
-    ax.text(14.5, len(names) - 0.5, 'KRR best\n(13.8%)', fontsize=7, color='red', va='bottom')
+    # Add KRR baseline reference (best across any holdout = 18.2%)
+    ax.axvline(x=18.2, color='red', linewidth=1, linestyle='--', alpha=0.7)
+    ax.text(19.0, len(names) - 0.5, 'KRR best\n(18.2%)', fontsize=7, color='red', va='bottom')
 
     n_holdouts = len(names)
     n_runs = sum(len(pts) for pts in all_points)
@@ -101,7 +103,7 @@ def plot_coverage(holdouts, output_path, show_canonical=True):
                  fontsize=9)
 
     if show_canonical:
-        ax.annotate('* = canonical holdout', xy=(0.98, 0.02),
+        ax.annotate('* = case-study holdout', xy=(0.98, 0.02),
                     xycoords='axes fraction', ha='right', va='bottom',
                     fontsize=7, color='#2171b5')
 

@@ -24,6 +24,7 @@ from config import (
     N, MASK, OPERATORS, OP_LIST, ALL_CHAINS, NUM_OPS,
     DEFAULT_HOLDOUTS, DEFAULT_SEEDS,
     DEFAULT_NUM_TRAIN_PER_CHAIN, DEFAULT_NUM_TEST_PER_CHAIN,
+    safe_chain_name,
 )
 from data import (
     generate_balanced_dataset, generate_test_dataset, find_valid_chains,
@@ -285,7 +286,7 @@ def main():
         print(f"  MLP:                   {results['mlp']:.1%}")
         print(f"  Random guess:          {1/49:.1%}")
 
-        out_file = os.path.join(args.output_dir, f"baselines_{holdout}.json")
+        out_file = os.path.join(args.output_dir, f"baselines_{safe_chain_name(holdout)}.json")
         with open(out_file, 'w') as f:
             json.dump(results, f, indent=2, default=str)
         print(f"  Saved to {out_file}")

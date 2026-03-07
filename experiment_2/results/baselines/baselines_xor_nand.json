@@ -1,0 +1,33 @@
+{
+  "holdout": "^d",
+  "seed": 42,
+  "oracle": 1.0,
+  "learned_tables": 0.994,
+  "knn": {
+    "1": {
+      "seen": 0.246125,
+      "holdout": 0.0
+    },
+    "3": {
+      "seen": 0.172875,
+      "holdout": 0.0
+    },
+    "5": {
+      "seen": 0.18908333333333333,
+      "holdout": 0.0
+    },
+    "11": {
+      "seen": 0.189125,
+      "holdout": 0.0
+    },
+    "21": {
+      "seen": 0.190125,
+      "holdout": 0.0
+    }
+  },
+  "krr": {
+    "best_accuracy": 0.118,
+    "best_config": "alpha=1.0,gamma=0.1"
+  },
+  "mlp": 0
+}

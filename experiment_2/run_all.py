@@ -20,7 +20,7 @@ import subprocess
 import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
-from config import DEFAULT_HOLDOUTS, DEFAULT_SEEDS
+from config import DEFAULT_HOLDOUTS, DEFAULT_SEEDS, safe_chain_name
 
 
 def run_single_train(args_tuple):
@@ -30,7 +30,7 @@ def run_single_train(args_tuple):
     t0 = time.time()
     logfile = os.path.join(
         common_args[common_args.index("--output_dir") + 1],
-        f"log_{holdout}_{seed}_{'_'.join(mode_args) or 'full'}.txt"
+        f"log_{safe_chain_name(holdout)}_{seed}_{'_'.join(mode_args) or 'full'}.txt"
     )
     # Set thread limits for CPU workers to prevent contention
     env = os.environ.copy()
@@ -115,7 +115,7 @@ def main():
             for seed in seeds:
                 for mode_args, mode_name in modes:
                     # Skip if already done
-                    out_dir = os.path.join(base_dir, f"holdout_{holdout}_seed_{seed}_{mode_name}")
+                    out_dir = os.path.join(base_dir, f"holdout_{safe_chain_name(holdout)}_seed_{seed}_{mode_name}")
                     if os.path.exists(os.path.join(out_dir, "results.json")):
                         print(f"  [SKIP] {holdout} seed={seed} {mode_name} (already done)")
                         continue
@@ -163,8 +163,8 @@ def main():
 
         for holdout in holdouts:
             seed = seeds[0]
-            model_dir = os.path.join(base_dir, f"holdout_{holdout}_seed_{seed}_full_familiar")
-            opaque_dir = os.path.join(base_dir, f"holdout_{holdout}_seed_{seed}_full_opaque")
+            model_dir = os.path.join(base_dir, f"holdout_{safe_chain_name(holdout)}_seed_{seed}_full_familiar")
+            opaque_dir = os.path.join(base_dir, f"holdout_{safe_chain_name(holdout)}_seed_{seed}_full_opaque")
 
             if not os.path.exists(os.path.join(model_dir, "best_model.pt")):
                 print(f"  Skipping interp for {holdout}: no model found at {model_dir}")

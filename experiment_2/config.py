@@ -41,7 +41,14 @@ OPERATORS = {
 
 OP_LIST = ['^', '|', '&', 'r', 'd', 'L', 'R']
 OP_NAMES = {'^': 'XOR', '|': 'OR', '&': 'AND', 'r': 'NOR', 'd': 'NAND', 'L': '<<', 'R': '>>'}
+# Filesystem-safe names (case-insensitive + no special chars for macOS/Windows)
+OP_SAFE = {'^': 'xor', '|': 'or', '&': 'and', 'r': 'nor', 'd': 'nand', 'L': 'lsh', 'R': 'rsh'}
 NUM_OPS = len(OP_LIST)
+
+
+def safe_chain_name(chain):
+    """Convert operator-pair chain to a case-safe directory name."""
+    return OP_SAFE[chain[0]] + '_' + OP_SAFE[chain[1]]
 
 ALL_CHAINS = [op1 + op2 for op1 in OP_LIST for op2 in OP_LIST]
 

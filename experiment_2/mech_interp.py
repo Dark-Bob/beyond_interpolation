@@ -9,7 +9,7 @@ Five analyses paralleling the CA paper's circuit extraction:
 5. Logit lens — when do operator predictions emerge?
 
 Usage:
-    python3 mech_interp.py --model_dir results/holdout_^|_seed_42_full_familiar \
+    python3 mech_interp.py --model_dir results/holdout_xor_or_seed_42_full_familiar \
                            --holdout "^|" --seed 42
 """
 

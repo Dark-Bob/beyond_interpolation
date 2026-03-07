@@ -25,7 +25,7 @@ from config import (
     DEFAULT_FEEDFORWARD_DIM, DEFAULT_DROPOUT,
     DEFAULT_EPOCHS, DEFAULT_BATCH_SIZE, DEFAULT_LR,
     DEFAULT_NUM_TRAIN_PER_CHAIN, DEFAULT_NUM_TEST_PER_CHAIN,
-    NUM_OPS,
+    NUM_OPS, safe_chain_name,
 )
 from data import (
     build_vocab, generate_balanced_dataset, generate_test_dataset,
@@ -149,7 +149,7 @@ def train_single(args, holdout_chain, seed, use_opaque=False, label_only=False):
     sym = "opaque" if use_opaque else "familiar"
     output_dir = os.path.join(
         args.output_dir,
-        f"holdout_{holdout_chain}_seed_{seed}_{mode}_{sym}"
+        f"holdout_{safe_chain_name(holdout_chain)}_seed_{seed}_{mode}_{sym}"
     )
     os.makedirs(output_dir, exist_ok=True)
 
